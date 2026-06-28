@@ -1,7 +1,7 @@
 // ── RRPS ROU TeamChat Service Worker ──
 // Change VERSION every time you update the app.
 // Installed devices will auto-update within 24 hours or on next open.
-const VERSION = "v1.0.0";
+const VERSION = "v1.0.1";
 const CACHE = "teamchat-" + VERSION;
 
 // Files to cache for offline use
